@@ -1,0 +1,35 @@
+body{
+    background-image: url("jumpstart5.jpg");
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+
+}
+li{
+    display: inline-block;
+}
+input{
+    border-radius: 35px;
+}
+button{
+    border-radius: 35px;
+}
+h1{
+    font-size: 3rem;
+    font-weight: 900;
+    color: gold;
+    color: #eeff00;
+    text-transform: uppercase;
+    animation: bounce 1.5s infinite ease-in-out;
+    text-shadow: 1px 1px 0 #18020e,
+    2px 2px 0 #0e0108,
+    3px 3px 0 #070104,
+    4px 4px 0 #0e0309,
+    5px 5px 0 #14030d
+
+
+}
+.btn1{
+    color: aqua;
+    background-color: black;
+}

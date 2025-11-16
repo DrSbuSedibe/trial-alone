@@ -1,0 +1,29 @@
+body {
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    background-image: url("jumpstart4.jpg");
+}
+input {
+    border-radius: 35px;
+}
+select {
+    border-radius: 35px;
+}
+button {
+    border-radius: 35px;
+}
+h1{
+    color: rgb(231, 235, 13);
+    font-size: 3rem;
+    font-weight: 900;
+    color: gold;
+    color: #eeff00;
+    text-transform: uppercase;
+    animation: bounce 1.5s infinite ease-in-out;
+    text-shadow: 1px 1px 0 #18020e,
+    2px 2px 0 #0e0108,
+    3px 3px 0 #070104,
+    4px 4px 0 #0e0309,
+    5px 5px 0 #14030d
+}
